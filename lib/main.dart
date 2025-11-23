@@ -26,7 +26,7 @@ class Home extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text("Home"),
-        backgroundColor: Colors.deepOrange.shade200,
+        backgroundColor: Colors.green.shade300,
 
       ),
 
